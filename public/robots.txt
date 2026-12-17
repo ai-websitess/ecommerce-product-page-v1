@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://e-commerce-product-page-godly-site-43c586.vercel.app/sitemap.xml
